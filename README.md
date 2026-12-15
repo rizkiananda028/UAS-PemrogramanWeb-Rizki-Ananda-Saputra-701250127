@@ -57,3 +57,20 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+# Aplikasi Pemesanan Makanan
+
+Aplikasi ini merupakan sistem pemesanan makanan berbasis web menggunakan Laravel.
+
+## Fitur Aplikasi
+1. Menampilkan daftar menu makanan.
+2. Menampilkan detail makanan.
+3. Melakukan pemesanan makanan.
+4. Mengelola pembayaran.
+5. Mengubah status pesanan.
+
+## Teknologi
+- Laravel
+- PHP
+- MySQL
+- Bootstrap
+- HTML dan CSS
