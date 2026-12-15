@@ -87,3 +87,11 @@ Aplikasi ini merupakan sistem pemesanan makanan berbasis web menggunakan Laravel
 ## Tujuan Aplikasi
 
 Aplikasi ini dibuat untuk mempermudah proses pemesanan makanan secara online serta membantu pengelolaan data pesanan dan pembayaran.
+
+## Informasi Pengembangan
+
+Aplikasi ini dikembangkan menggunakan framework Laravel dengan bahasa pemrograman PHP.
+
+Database yang digunakan adalah MySQL untuk menyimpan data menu, pesanan, dan pembayaran.
+
+Tampilan aplikasi menggunakan Bootstrap, HTML, dan CSS agar lebih mudah digunakan.
