@@ -74,3 +74,16 @@ Aplikasi ini merupakan sistem pemesanan makanan berbasis web menggunakan Laravel
 - MySQL
 - Bootstrap
 - HTML dan CSS
+
+## Alur Penggunaan Aplikasi
+
+1. Pengguna membuka halaman menu makanan.
+2. Pengguna melihat daftar makanan yang tersedia.
+3. Pengguna memilih makanan untuk melihat detail.
+4. Pengguna melakukan pemesanan makanan.
+5. Sistem menampilkan data pesanan dan total pembayaran.
+6. Pengguna dapat melihat dan mengubah status pesanan.
+
+## Tujuan Aplikasi
+
+Aplikasi ini dibuat untuk mempermudah proses pemesanan makanan secara online serta membantu pengelolaan data pesanan dan pembayaran.
