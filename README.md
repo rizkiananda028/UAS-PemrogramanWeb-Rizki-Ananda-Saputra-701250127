@@ -95,3 +95,7 @@ Aplikasi ini dikembangkan menggunakan framework Laravel dengan bahasa pemrograma
 Database yang digunakan adalah MySQL untuk menyimpan data menu, pesanan, dan pembayaran.
 
 Tampilan aplikasi menggunakan Bootstrap, HTML, dan CSS agar lebih mudah digunakan.
+
+## Penutup
+
+Demikian dokumentasi aplikasi pemesanan makanan berbasis web menggunakan Laravel. Semoga aplikasi ini dapat membantu proses pemesanan dan pengelolaan makanan menjadi lebih mudah dan efisien.
